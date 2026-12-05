@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+**/node_modules/
+docs/
+# Environment variables — NEVER commit these
+.env
+**/.env
+!**/.env.example
+
+# Build outputs
+client/dist/
+client/build/
+
+# Hardhat
+blockchain/artifacts/
+blockchain/cache/
+blockchain/ignition/deployments/
+
+# Python
+python-service/__pycache__/
+python-service/*.pyc
+python-service/venv/
+python-service/.venv/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
